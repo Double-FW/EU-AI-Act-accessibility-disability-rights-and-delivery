@@ -12,10 +12,13 @@ These instructions apply throughout this repository. Help people understand and 
 | Classify scope or role | `docs/scope-and-surface-coverage.md` | System/scope record; current Articles 2, 3, 5, 6, 25, 111, 113 and relevant annexes. |
 | Draft policy or plan delivery | `docs/governance-runbook.md` | Policy starter and obligation map. |
 | Deliver or evaluate accessibility | `docs/accessibility-delivery.md` | Double-FW delivery map and actual owning test documents. |
+| Design or assess an agentic experience | `docs/governance-runbook.md` section RB07 | Relevant LGIR+S specification, Understanding pages and evaluation method. |
 | Prepare reporting | `docs/reporting.md` | Incident/decision records, current authority instructions and report pack. |
 | Update legal or technical sources | `sources/source-register.md` | Status file, affected documents, source-change workflow WF12. |
 
 Use `README.md` for orientation, not as sufficient evidence for a legal or technical conclusion.
+
+For an agentic experience, use the workflow mapping in RB07 to select relevant candidate criteria for the actual task, affected people and authority. Retrieve the owning LGIR+S criterion and retain its version and evidence status. Record legal applicability, proposed controls, product findings and participant accounts separately. Continue to follow this repository's scope and evidence rules.
 
 ## Authority and interpretation
 
