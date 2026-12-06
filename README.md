@@ -13,6 +13,7 @@ It covers AI in **websites, web apps, native mobile and desktop apps, APIs, back
 | What does the Act mean for people and organisations? | [Human-centred guide](docs/human-centred-guide.md) | An informed understanding of rights, responsibilities and practical choices. |
 | Is this system or use in scope? | [Scope and surface coverage](docs/scope-and-surface-coverage.md) | A reasoned applicability record, including product and legacy-system routes. |
 | How do we manage delivery? | [Governance runbook](docs/governance-runbook.md) | Policies, owners, repeatable workflows and operational decisions. |
+| How can agentic experiences be evaluated alongside governance? | [LGIR+S workflow mapping](docs/governance-runbook.md#rb07--connect-workflows-with-lgirs) | Candidate experience questions and evidence to consider for the actual service. |
 | How do we deliver accessibility? | [Accessibility delivery guide](docs/accessibility-delivery.md) | Requirements, methods, test coverage, user research and correction evidence. |
 | What obligations need evidence? | [Obligations and evidence map](docs/obligations-and-evidence.md) | A local, role-specific requirement register. |
 | How do other laws connect? | [Legal interfaces](docs/legal-interfaces.md) | Separate EAA, WAD, AVMSD, equality, privacy and sector conclusions. |
