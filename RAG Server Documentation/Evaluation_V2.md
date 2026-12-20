@@ -1,6 +1,6 @@
 # Double FW RAG evaluation and assurance framework 2.0.0
 
-**Trial, review only.** v1 questions and results remain unchanged for continuity. This framework is shared across Cognitive UX Design, Design Thinking and AAET; each repository has its own evidence judgements, questions and measured regression floors. No repository guidance or corpus approval is changed.
+**Trial, review only.** The v1 and v2 suites are new, authored for this repository. The framework is adapted from Batch 1 (Cognitive UX Design, Design Thinking and AAET); each repository retains its own evidence judgements, questions and measured regression floors. No repository guidance or corpus approval is changed.
 
 ## Evaluate
 

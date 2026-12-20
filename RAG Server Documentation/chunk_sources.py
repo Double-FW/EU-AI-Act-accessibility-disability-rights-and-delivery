@@ -2,15 +2,15 @@
 """Chunk the selected review sources into retrieval-ready JSONL.
 
 Reads each source at the exact Git blob recorded in Source_Inventory.json, so the
-output matches the compiled reference without parsing it. Uses PyYAML for safe frontmatter parsing.
+output matches the pinned source without executing its content. Uses PyYAML for safe frontmatter parsing.
 
 Outputs (written next to this script unless --out is given):
-  chunks.jsonl         one JSON object per chunk, with exact text and metadata
+  chunks-NNN.jsonl.gz  compressed JSONL shards, exact text and metadata
   chunk_manifest.json  parameters, counts, metadata gaps and size distribution
-  task_routing.json    the AGENTS.md task-routing table as data
+  task_routing.json    explicit allowlisted task routes as data
 
 Metadata that a source does not declare is recorded as "unknown" and listed in
-`metadata_gaps`; nothing is inferred. The compiled reference and the individual
+`metadata_gaps`; nothing is inferred. The generated chunks and the individual
 sources are not independent evidence, so index only one of them.
 
 Usage:

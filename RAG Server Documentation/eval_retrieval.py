@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Validate and score the Little Book retrieval test questions.
+"""Validate and score repository-specific retrieval test questions.
 
-  python3 eval_retrieval.py --validate          check every expectation against chunks.jsonl
+  python3 eval_retrieval.py --validate          check every expectation against manifest-listed shards
   python3 eval_retrieval.py --run               score the built-in BM25 baseline
   python3 eval_retrieval.py --run --retriever my_retriever.py
 
