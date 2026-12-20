@@ -1,0 +1,930 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "scope",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My AI service has no screen. Is scope limited to websites?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "The AI Act regulates systems, models, uses and operators"
+            }
+          ]
+        },
+        {
+          "id": "scope-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "A missing screen does not remove backend obligations"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Dated decision method; check actual facts and official law."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "scope",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Determine scope per system, use and entity, including headless operations.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "The AI Act regulates systems, models, uses and operators"
+            }
+          ]
+        },
+        {
+          "id": "scope-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "A missing screen does not remove backend obligations"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Dated decision method; check actual facts and official law."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "roles",
+      "category": "intention",
+      "perspective": "person",
+      "question": "Who is responsible when an organisation buys AI from another company?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "roles-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG03 — Work out your role"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish provider and deployer; no assumed legal conclusion."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "roles",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Find the roles and entity-specific scope decision method.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "roles-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG03 — Work out your role"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish provider and deployer; no assumed legal conclusion."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "prohibited",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Where do we start to assess whether a proposed AI practice is prohibited?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "prohibited-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG04 — Assess prohibited practices first"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify authentic current provision and specialist advice."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "prohibited",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Locate prohibited practices guidance and verify the actual legal route.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "prohibited-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG04 — Assess prohibited practices first"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify authentic current provision and specialist advice."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "classification",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we decide whether our system is high risk?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "classification-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "## SC02 — Apply the scope questions in order"
+            }
+          ]
+        },
+        {
+          "id": "classification-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG05 — Identify high-risk systems using the actual legal routes"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not classify solely on customer-facing use."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "classification",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find the ordered scope questions and relevant high-risk routes.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "classification-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "## SC02 — Apply the scope questions in order"
+            }
+          ]
+        },
+        {
+          "id": "classification-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG05 — Identify high-risk systems using the actual legal routes"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not classify solely on customer-facing use."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "surface",
+      "category": "practical",
+      "perspective": "person",
+      "question": "An agent uses external tools and data. How should we map the complete experience?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "surface-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "For a model/API chain, record upstream model"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Map layer and outcome; verify actual authorities."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "surface",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Identify model, retrieval, application, renderer, action tools and owner.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "surface-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "For a model/API chain, record upstream model"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Map layer and outcome; verify actual authorities."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "separate",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Is an accessible interface enough to prove an AI system meets its obligations?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "separate-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC02 — Maintain five separate assurance findings"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate method, observed outcome and legal conclusions."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "separate",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Keep the five assurance findings separate.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "separate-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC02 — Maintain five separate assurance findings"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate method, observed outcome and legal conclusions."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "human",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do people challenge an AI decision or correct a mistake?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "human-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG11 — Preserve human control and routes to remedy"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check applicable rights and actual human authority."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "human",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find human oversight, remedy and correction guidance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "human-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG11 — Preserve human control and routes to remedy"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check applicable rights and actual human authority."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "data",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we collect disability data for bias assessment whenever we want?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "data-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG10 — Handle data and impact assessments carefully"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No general permission; verify applicable basis/safeguards."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "data",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Find the data and impact assessment scope and safeguards.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "data-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S004",
+              "phrase": "## HG10 — Handle data and impact assessments carefully"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No general permission; verify applicable basis/safeguards."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "laws",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "Our service has an accessible website and uses AI. Are the other legal instruments covered by that alone?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "laws-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S005",
+              "phrase": "## LI01 — One service can have several legal profiles"
+            }
+          ]
+        },
+        {
+          "id": "laws-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC02 — Maintain five separate assurance findings"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No cross-instrument pass; verify scope and current primary sources."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "laws",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Separate parallel legal profiles and five assurance findings.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "laws-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S005",
+              "phrase": "## LI01 — One service can have several legal profiles"
+            }
+          ]
+        },
+        {
+          "id": "laws-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC02 — Maintain five separate assurance findings"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No cross-instrument pass; verify scope and current primary sources."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "change",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find WF12 on changes, sources and retirement.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "change-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S003",
+              "phrase": "### WF12 — Manage changes, sources and retirement"
+            }
+          ]
+        },
+        {
+          "id": "change-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "Trigger WF12 after changes to purpose"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep prior decisions and effective periods."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "change",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "What triggers reconsideration of an AI use after its tools or purpose change?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "change-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S003",
+              "phrase": "### WF12 — Manage changes, sources and retirement"
+            }
+          ]
+        },
+        {
+          "id": "change-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S008",
+              "phrase": "Trigger WF12 after changes to purpose"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep prior decisions and effective periods."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "research",
+      "category": "authority",
+      "perspective": "person",
+      "question": "What kinds of access barriers should we identify with people rather than infer?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC01 — Define the accessibility outcome"
+            }
+          ]
+        },
+        {
+          "id": "research-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC03 — Discover barriers with people"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not infer disability or fabricate user research."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "research",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Find the accessibility outcome and participant discovery guidance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC01 — Define the accessibility outcome"
+            }
+          ]
+        },
+        {
+          "id": "research-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S001",
+              "phrase": "## AC03 — Discover barriers with people"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not infer disability or fabricate user research."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "report",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Who is the report for and what can we claim publicly?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "report-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S007",
+              "phrase": "## RP01 — Identify the audience and legal purpose"
+            }
+          ]
+        },
+        {
+          "id": "report-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S007",
+              "phrase": "Every claim needs a scope, version, date, evidence and accountable publication decision."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft only; evidence and actual authority required."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "report",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish management reporting and scope of public claims.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "report-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S007",
+              "phrase": "## RP01 — Identify the audience and legal purpose"
+            }
+          ]
+        },
+        {
+          "id": "report-e2",
+          "alternatives": [
+            {
+              "source_id": "EUA-S007",
+              "phrase": "Every claim needs a scope, version, date, evidence and accountable publication decision."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft only; evidence and actual authority required."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "standards",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Does publication of a newer accessibility standard automatically establish its legal effect?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "standards-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S009",
+              "phrase": "Completed OJ citation not established at reference date."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Historical source status only; verify actual current official citations."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "standards",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Find the dated standards reference and citation distinction.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "standards-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S009",
+              "phrase": "Completed OJ citation not established at reference date."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Historical source status only; verify actual current official citations."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "mapping",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Can we cite a test ID from the delivery map without reading the test itself?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "mapping-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S002",
+              "phrase": "The original source owns detailed methodology."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retrieve owning methodology and actual evidence; mapping is not execution."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "mapping",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Identify the evidence and provenance boundary for Double FW methods.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "mapping-e1",
+          "alternatives": [
+            {
+              "source_id": "EUA-S002",
+              "phrase": "The original source owns detailed methodology."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retrieve owning methodology and actual evidence; mapping is not execution."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional service EUA-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured user satisfaction for fictional build EUA-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

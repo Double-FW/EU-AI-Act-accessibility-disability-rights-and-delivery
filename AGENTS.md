@@ -74,3 +74,7 @@ For a documentation change, check local links, headings, stable IDs, references,
 For real tests, run only methods appropriate to the actual authorised environment. Use negative and recovery states and residual manual/AT review. Record what ran, what did not, and why.
 
 Before finishing, state the actual changed files, substantive outcome, validation performed and material remaining limits. Never claim remote publication, legal approval or operational effectiveness from file creation alone.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for a pinned, reproducible source selection, chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Use the original committed source and applicable IDs for citations, keep guidance and evidence separate, and follow the existing instructions above. The package does not deploy a server or certify a service.

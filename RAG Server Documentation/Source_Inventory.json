@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery",
+  "source_revision": "e0b4f11a8441223d36e83fc1fc8f6abd214679ce",
+  "source_count": 18,
+  "selection": "Dated Double FW editorial analysis and proposed delivery guidance, source register and blank working templates. Full historical critique is a pinned background dependency rather than duplicate evidence of legal obligations; illustrative scenarios and publication/validation records are excluded. No primary legislation imported.",
+  "sources": [
+    {
+      "id": "EUA-S001",
+      "path": "docs/accessibility-delivery.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "deba9f5d7ee321cf57545d2bb594b7d291c028f5"
+    },
+    {
+      "id": "EUA-S002",
+      "path": "docs/double-fw-delivery-map.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "0a4f7df96608c76522414b0e16f474bcce1b01f2"
+    },
+    {
+      "id": "EUA-S003",
+      "path": "docs/governance-runbook.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "1b1bb36a83e0f798fb879d0556fafbb10abac0be"
+    },
+    {
+      "id": "EUA-S004",
+      "path": "docs/human-centred-guide.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "3463180d5f08f3be49f2e9ae7829d5fadca2c5ae"
+    },
+    {
+      "id": "EUA-S005",
+      "path": "docs/legal-interfaces.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "a03634b328636e1c92f8ea1a92d13158db24817b"
+    },
+    {
+      "id": "EUA-S006",
+      "path": "docs/obligations-and-evidence.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "31deac9f5ed705d66f6802b5212a544b596995ec"
+    },
+    {
+      "id": "EUA-S007",
+      "path": "docs/reporting.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "7bde5462ad79c35fa51f26d2ec5308107718ec9d"
+    },
+    {
+      "id": "EUA-S008",
+      "path": "docs/scope-and-surface-coverage.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "c339d99f23245938854f54b0f3cddde5b33f2079"
+    },
+    {
+      "id": "EUA-S009",
+      "path": "sources/legal-and-standards-status.md",
+      "kind": "markdown",
+      "authority": "dated source register or research metadata; verify primary source",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "eaa147957237f60545b7a54ebe2092fd53fd6580"
+    },
+    {
+      "id": "EUA-S010",
+      "path": "sources/research-basis.md",
+      "kind": "markdown",
+      "authority": "dated source register or research metadata; verify primary source",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "67d187475647832a1fb2cf12618ff6c8e808343f"
+    },
+    {
+      "id": "EUA-S011",
+      "path": "sources/source-register.md",
+      "kind": "markdown",
+      "authority": "dated source register or research metadata; verify primary source",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "ae4c8934eec2b00e63e2f9a0c66d5d03b76dd1b3"
+    },
+    {
+      "id": "EUA-S012",
+      "path": "templates/assessment-and-test-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "0c7509377bee5dfd3a2ae4c58b78ced155b519f3"
+    },
+    {
+      "id": "EUA-S013",
+      "path": "templates/decision-and-corrective-action.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "8b2fc79d6d47535452d4d7ce78f12ecb2d495071"
+    },
+    {
+      "id": "EUA-S014",
+      "path": "templates/policy-starter.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "bd9aebaca33ba6d783691757205e0fdee2ca9963"
+    },
+    {
+      "id": "EUA-S015",
+      "path": "templates/report-pack.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "7776306b61a52f5a66bccc4b6c1393fe57ca18e9"
+    },
+    {
+      "id": "EUA-S016",
+      "path": "templates/risk-and-impact-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "a8e2f351b75dbc1e5068cab891cebd11c417e8a0"
+    },
+    {
+      "id": "EUA-S017",
+      "path": "templates/supplier-and-change-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "98064023dae0a7dbb93aaf72111aba772de188cc"
+    },
+    {
+      "id": "EUA-S018",
+      "path": "templates/system-and-scope-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      },
+      "git_blob": "4ea2eb69e31bf7613bbf4d901bc262a43c78b334"
+    }
+  ],
+  "dependency_blobs": {
+    "EU_AI_Act_Accessibility_Full_Analysis.md": "18e5329c3a6404b0a885d4f0c883bc0f983e5d3b"
+  },
+  "repository_licence_blob": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06"
+}
