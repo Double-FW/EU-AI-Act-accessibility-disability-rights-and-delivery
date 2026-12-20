@@ -1,0 +1,394 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery",
+  "sources": [
+    {
+      "id": "EUA-S001",
+      "path": "docs/accessibility-delivery.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S002",
+      "path": "docs/double-fw-delivery-map.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S003",
+      "path": "docs/governance-runbook.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S004",
+      "path": "docs/human-centred-guide.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S005",
+      "path": "docs/legal-interfaces.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S006",
+      "path": "docs/obligations-and-evidence.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S007",
+      "path": "docs/reporting.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S008",
+      "path": "docs/scope-and-surface-coverage.md",
+      "kind": "markdown",
+      "authority": "dated editorial regulatory guidance; not law",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S009",
+      "path": "sources/legal-and-standards-status.md",
+      "kind": "markdown",
+      "authority": "dated source register or research metadata; verify primary source",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S010",
+      "path": "sources/research-basis.md",
+      "kind": "markdown",
+      "authority": "dated source register or research metadata; verify primary source",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S011",
+      "path": "sources/source-register.md",
+      "kind": "markdown",
+      "authority": "dated source register or research metadata; verify primary source",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S012",
+      "path": "templates/assessment-and-test-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S013",
+      "path": "templates/decision-and-corrective-action.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S014",
+      "path": "templates/policy-starter.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S015",
+      "path": "templates/report-pack.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S016",
+      "path": "templates/risk-and-impact-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S017",
+      "path": "templates/supplier-and-change-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    },
+    {
+      "id": "EUA-S018",
+      "path": "templates/system-and-scope-record.md",
+      "kind": "markdown",
+      "authority": "blank working template; not evidence or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "reference_date": "2026-11-11",
+        "basis": "Repository README and dated document headers; editorial snapshot, not verified current law."
+      }
+    }
+  ],
+  "dependencies": [
+    "EU_AI_Act_Accessibility_Full_Analysis.md"
+  ],
+  "reviewed_exclusions": [
+    "ADOPTION.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "EU_AI_Act_Accessibility_Full_Analysis.md",
+    "README.md",
+    "VALIDATION.md",
+    "examples/worked-scenarios.md"
+  ],
+  "selection": "Dated Double FW editorial analysis and proposed delivery guidance, source register and blank working templates. Full historical critique is a pinned background dependency rather than duplicate evidence of legal obligations; illustrative scenarios and publication/validation records are excluded. No primary legislation imported.",
+  "candidate_roots": [
+    ".",
+    "docs",
+    "sources",
+    "templates",
+    "examples"
+  ],
+  "candidate_extensions": [
+    ".md"
+  ],
+  "routes": [
+    {
+      "task": "Explain and classify",
+      "start_with": [
+        {
+          "path": "docs/human-centred-guide.md",
+          "source_id": "EUA-S004"
+        },
+        {
+          "path": "docs/scope-and-surface-coverage.md",
+          "source_id": "EUA-S008"
+        },
+        {
+          "path": "sources/legal-and-standards-status.md",
+          "source_id": "EUA-S009"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    },
+    {
+      "task": "Governance and delivery",
+      "start_with": [
+        {
+          "path": "docs/governance-runbook.md",
+          "source_id": "EUA-S003"
+        },
+        {
+          "path": "docs/obligations-and-evidence.md",
+          "source_id": "EUA-S006"
+        },
+        {
+          "path": "templates/policy-starter.md",
+          "source_id": "EUA-S014"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    },
+    {
+      "task": "Accessibility and agentic experience",
+      "start_with": [
+        {
+          "path": "docs/accessibility-delivery.md",
+          "source_id": "EUA-S001"
+        },
+        {
+          "path": "docs/double-fw-delivery-map.md",
+          "source_id": "EUA-S002"
+        },
+        {
+          "path": "docs/governance-runbook.md",
+          "source_id": "EUA-S003"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    },
+    {
+      "task": "Separate legal instruments",
+      "start_with": [
+        {
+          "path": "docs/legal-interfaces.md",
+          "source_id": "EUA-S005"
+        },
+        {
+          "path": "sources/source-register.md",
+          "source_id": "EUA-S011"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    },
+    {
+      "task": "Reporting and decisions",
+      "start_with": [
+        {
+          "path": "docs/reporting.md",
+          "source_id": "EUA-S007"
+        },
+        {
+          "path": "templates/report-pack.md",
+          "source_id": "EUA-S015"
+        },
+        {
+          "path": "templates/decision-and-corrective-action.md",
+          "source_id": "EUA-S013"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    },
+    {
+      "task": "Risk and suppliers",
+      "start_with": [
+        {
+          "path": "templates/risk-and-impact-record.md",
+          "source_id": "EUA-S016"
+        },
+        {
+          "path": "templates/supplier-and-change-record.md",
+          "source_id": "EUA-S017"
+        },
+        {
+          "path": "templates/system-and-scope-record.md",
+          "source_id": "EUA-S018"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    },
+    {
+      "task": "Source update",
+      "start_with": [
+        {
+          "path": "sources/source-register.md",
+          "source_id": "EUA-S011"
+        },
+        {
+          "path": "sources/legal-and-standards-status.md",
+          "source_id": "EUA-S009"
+        },
+        {
+          "path": "sources/research-basis.md",
+          "source_id": "EUA-S010"
+        }
+      ],
+      "required_context": [
+        "AI use and role",
+        "territory and sector",
+        "applicable date",
+        "actual evidence"
+      ],
+      "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability."
+    }
+  ]
+}

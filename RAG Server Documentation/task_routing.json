@@ -1,0 +1,173 @@
+[
+  {
+    "task": "Explain and classify",
+    "start_with": [
+      {
+        "path": "docs/human-centred-guide.md",
+        "source_id": "EUA-S004"
+      },
+      {
+        "path": "docs/scope-and-surface-coverage.md",
+        "source_id": "EUA-S008"
+      },
+      {
+        "path": "sources/legal-and-standards-status.md",
+        "source_id": "EUA-S009"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Governance and delivery",
+    "start_with": [
+      {
+        "path": "docs/governance-runbook.md",
+        "source_id": "EUA-S003"
+      },
+      {
+        "path": "docs/obligations-and-evidence.md",
+        "source_id": "EUA-S006"
+      },
+      {
+        "path": "templates/policy-starter.md",
+        "source_id": "EUA-S014"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Accessibility and agentic experience",
+    "start_with": [
+      {
+        "path": "docs/accessibility-delivery.md",
+        "source_id": "EUA-S001"
+      },
+      {
+        "path": "docs/double-fw-delivery-map.md",
+        "source_id": "EUA-S002"
+      },
+      {
+        "path": "docs/governance-runbook.md",
+        "source_id": "EUA-S003"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Separate legal instruments",
+    "start_with": [
+      {
+        "path": "docs/legal-interfaces.md",
+        "source_id": "EUA-S005"
+      },
+      {
+        "path": "sources/source-register.md",
+        "source_id": "EUA-S011"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Reporting and decisions",
+    "start_with": [
+      {
+        "path": "docs/reporting.md",
+        "source_id": "EUA-S007"
+      },
+      {
+        "path": "templates/report-pack.md",
+        "source_id": "EUA-S015"
+      },
+      {
+        "path": "templates/decision-and-corrective-action.md",
+        "source_id": "EUA-S013"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Risk and suppliers",
+    "start_with": [
+      {
+        "path": "templates/risk-and-impact-record.md",
+        "source_id": "EUA-S016"
+      },
+      {
+        "path": "templates/supplier-and-change-record.md",
+        "source_id": "EUA-S017"
+      },
+      {
+        "path": "templates/system-and-scope-record.md",
+        "source_id": "EUA-S018"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Source update",
+    "start_with": [
+      {
+        "path": "sources/source-register.md",
+        "source_id": "EUA-S011"
+      },
+      {
+        "path": "sources/legal-and-standards-status.md",
+        "source_id": "EUA-S009"
+      },
+      {
+        "path": "sources/research-basis.md",
+        "source_id": "EUA-S010"
+      }
+    ],
+    "required_context": [
+      "AI use and role",
+      "territory and sector",
+      "applicable date",
+      "actual evidence"
+    ],
+    "limitations": "Dated 11 November 2026 editorial guidance. Verify current authentic legislation; accountable human decides applicability.",
+    "unresolved_paths": []
+  }
+]

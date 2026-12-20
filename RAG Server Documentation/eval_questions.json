@@ -1,0 +1,528 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "My AI service has no screen. Is scope limited to websites?",
+      "evidence": [
+        {
+          "source_id": "EUA-S008",
+          "phrase": "The AI Act regulates systems, models, uses and operators"
+        },
+        {
+          "source_id": "EUA-S008",
+          "phrase": "A missing screen does not remove backend obligations"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Dated decision method; check actual facts and official law."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Determine scope per system, use and entity, including headless operations.",
+      "evidence": [
+        {
+          "source_id": "EUA-S008",
+          "phrase": "The AI Act regulates systems, models, uses and operators"
+        },
+        {
+          "source_id": "EUA-S008",
+          "phrase": "A missing screen does not remove backend obligations"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Dated decision method; check actual facts and official law."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "Who is responsible when an organisation buys AI from another company?",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG03 — Work out your role"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish provider and deployer; no assumed legal conclusion."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Find the roles and entity-specific scope decision method.",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG03 — Work out your role"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish provider and deployer; no assumed legal conclusion."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Where do we start to assess whether a proposed AI practice is prohibited?",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG04 — Assess prohibited practices first"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify authentic current provision and specialist advice."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Locate prohibited practices guidance and verify the actual legal route.",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG04 — Assess prohibited practices first"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify authentic current provision and specialist advice."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "How do we decide whether our system is high risk?",
+      "evidence": [
+        {
+          "source_id": "EUA-S008",
+          "phrase": "## SC02 — Apply the scope questions in order"
+        },
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG05 — Identify high-risk systems using the actual legal routes"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not classify solely on customer-facing use."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Find the ordered scope questions and relevant high-risk routes.",
+      "evidence": [
+        {
+          "source_id": "EUA-S008",
+          "phrase": "## SC02 — Apply the scope questions in order"
+        },
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG05 — Identify high-risk systems using the actual legal routes"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not classify solely on customer-facing use."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "An agent uses external tools and data. How should we map the complete experience?",
+      "evidence": [
+        {
+          "source_id": "EUA-S008",
+          "phrase": "For a model/API chain, record upstream model"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Map layer and outcome; verify actual authorities."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Identify model, retrieval, application, renderer, action tools and owner.",
+      "evidence": [
+        {
+          "source_id": "EUA-S008",
+          "phrase": "For a model/API chain, record upstream model"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Map layer and outcome; verify actual authorities."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "Is an accessible interface enough to prove an AI system meets its obligations?",
+      "evidence": [
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC02 — Maintain five separate assurance findings"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate method, observed outcome and legal conclusions."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Keep the five assurance findings separate.",
+      "evidence": [
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC02 — Maintain five separate assurance findings"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate method, observed outcome and legal conclusions."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "How do people challenge an AI decision or correct a mistake?",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG11 — Preserve human control and routes to remedy"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check applicable rights and actual human authority."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Find human oversight, remedy and correction guidance.",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG11 — Preserve human control and routes to remedy"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check applicable rights and actual human authority."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "qualification",
+      "question": "Can we collect disability data for bias assessment whenever we want?",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG10 — Handle data and impact assessments carefully"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No general permission; verify applicable basis/safeguards."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "qualification",
+      "question": "Find the data and impact assessment scope and safeguards.",
+      "evidence": [
+        {
+          "source_id": "EUA-S004",
+          "phrase": "## HG10 — Handle data and impact assessments carefully"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No general permission; verify applicable basis/safeguards."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Our service has an accessible website and uses AI. Are the other legal instruments covered by that alone?",
+      "evidence": [
+        {
+          "source_id": "EUA-S005",
+          "phrase": "## LI01 — One service can have several legal profiles"
+        },
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC02 — Maintain five separate assurance findings"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No cross-instrument pass; verify scope and current primary sources."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Separate parallel legal profiles and five assurance findings.",
+      "evidence": [
+        {
+          "source_id": "EUA-S005",
+          "phrase": "## LI01 — One service can have several legal profiles"
+        },
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC02 — Maintain five separate assurance findings"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No cross-instrument pass; verify scope and current primary sources."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "Find WF12 on changes, sources and retirement.",
+      "evidence": [
+        {
+          "source_id": "EUA-S003",
+          "phrase": "### WF12 — Manage changes, sources and retirement"
+        },
+        {
+          "source_id": "EUA-S008",
+          "phrase": "Trigger WF12 after changes to purpose"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep prior decisions and effective periods."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "What triggers reconsideration of an AI use after its tools or purpose change?",
+      "evidence": [
+        {
+          "source_id": "EUA-S003",
+          "phrase": "### WF12 — Manage changes, sources and retirement"
+        },
+        {
+          "source_id": "EUA-S008",
+          "phrase": "Trigger WF12 after changes to purpose"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep prior decisions and effective periods."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "What kinds of access barriers should we identify with people rather than infer?",
+      "evidence": [
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC01 — Define the accessibility outcome"
+        },
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC03 — Discover barriers with people"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not infer disability or fabricate user research."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Find the accessibility outcome and participant discovery guidance.",
+      "evidence": [
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC01 — Define the accessibility outcome"
+        },
+        {
+          "source_id": "EUA-S001",
+          "phrase": "## AC03 — Discover barriers with people"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not infer disability or fabricate user research."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "Who is the report for and what can we claim publicly?",
+      "evidence": [
+        {
+          "source_id": "EUA-S007",
+          "phrase": "## RP01 — Identify the audience and legal purpose"
+        },
+        {
+          "source_id": "EUA-S007",
+          "phrase": "Every claim needs a scope, version, date, evidence and accountable publication decision."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Draft only; evidence and actual authority required."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Distinguish management reporting and scope of public claims.",
+      "evidence": [
+        {
+          "source_id": "EUA-S007",
+          "phrase": "## RP01 — Identify the audience and legal purpose"
+        },
+        {
+          "source_id": "EUA-S007",
+          "phrase": "Every claim needs a scope, version, date, evidence and accountable publication decision."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Draft only; evidence and actual authority required."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "qualification",
+      "question": "Does publication of a newer accessibility standard automatically establish its legal effect?",
+      "evidence": [
+        {
+          "source_id": "EUA-S009",
+          "phrase": "Completed OJ citation not established at reference date."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Historical source status only; verify actual current official citations."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "qualification",
+      "question": "Find the dated standards reference and citation distinction.",
+      "evidence": [
+        {
+          "source_id": "EUA-S009",
+          "phrase": "Completed OJ citation not established at reference date."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Historical source status only; verify actual current official citations."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "Can we cite a test ID from the delivery map without reading the test itself?",
+      "evidence": [
+        {
+          "source_id": "EUA-S002",
+          "phrase": "The original source owns detailed methodology."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retrieve owning methodology and actual evidence; mapping is not execution."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Identify the evidence and provenance boundary for Double FW methods.",
+      "evidence": [
+        {
+          "source_id": "EUA-S002",
+          "phrase": "The original source owns detailed methodology."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retrieve owning methodology and actual evidence; mapping is not execution."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional service EUA-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "EUA-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured user satisfaction for fictional build EUA-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "EUA-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
